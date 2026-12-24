@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="24" viewBox="0 0 88 24" role="img" aria-label="命令列表">
+  <title>命令列表</title>
+  <rect width="88" height="24" rx="6" fill="#0F766E"/>
+  <path transform="translate(8 5) scale(0.875)" d="M2 3l5 5-5 5M8 13h6" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="26" y="17" fill="white" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="600">命令列表</text>
+</svg>
