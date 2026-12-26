@@ -6,7 +6,7 @@
 
 用于研究、翻译和验证 Steam 成就文本的 skill，可从真实 `UserGameStatsSchema_*.bin` 或公开 App ID 开始。两条路线均输出可独立投稿的翻译库 JSON；真实 BIN 项目同时保留无损 BIN 和标准 ZIP 输出。翻译时对照所有已获取语言，并结合成就语境研究和经核实的已有翻译。
 
-[![最新版本](docs/badges/release.svg)](https://github.com/GaBoron/steam-achievement-localizer-skill/releases/latest) [![安装指南](docs/badges/install.svg)](#安装) [![命令列表](docs/badges/commands.svg)](#命令) [![贡献指南](docs/badges/contributing.svg)](CONTRIBUTING.md) [![MIT 许可证](docs/badges/mit.svg)](LICENSE)
+[![v1.2.0](docs/badges/release.svg)](https://github.com/GaBoron/steam-achievement-localizer-skill/releases/tag/v1.2.0) [![安装指南](docs/badges/install.svg)](#安装) [![命令列表](docs/badges/commands.svg)](#命令) [![翻译库](docs/badges/library.svg)](https://github.com/GaBoron/steam-achievement-translation-library) [![贡献指南](docs/badges/contributing.svg)](CONTRIBUTING.md) [![MIT](docs/badges/mit.svg)](LICENSE)
 
 ## 与相关仓库的分工
 

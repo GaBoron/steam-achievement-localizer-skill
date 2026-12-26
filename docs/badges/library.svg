@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="20" viewBox="0 0 60 20" role="img" aria-label="翻译库">
+  <title>翻译库</title>
+  <rect width="60" height="20" rx="5" fill="#1B506E"/>
+  <path transform="translate(6 4) scale(0.75)" d="M1.5 2h3v12h-3ZM6.5 2h3v12h-3ZM11 3l2.5-.7 2 11-2.5.7Z" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="21" y="14" textLength="33" lengthAdjust="spacingAndGlyphs" fill="white" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600">翻译库</text>
+</svg>

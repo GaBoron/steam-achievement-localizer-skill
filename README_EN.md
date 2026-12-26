@@ -6,7 +6,7 @@ Current version: `v1.2.0`
 
 A skill for researching, translating, and verifying Steam achievements from a real `UserGameStatsSchema_*.bin` or a public App ID. Both routes produce standalone translation-library JSON. Real BIN projects also retain lossless BIN and standard ZIP output. Translation compares all acquired languages and uses achievement-specific online research and verified existing translations.
 
-[![Latest release](docs/badges/en/release.svg)](https://github.com/GaBoron/steam-achievement-localizer-skill/releases/latest) [![Installation](docs/badges/en/install.svg)](#install) [![Commands](docs/badges/en/commands.svg)](#commands) [![Contributing](docs/badges/en/contributing.svg)](CONTRIBUTING_EN.md) [![MIT License](docs/badges/en/mit.svg)](LICENSE)
+[![v1.2.0](docs/badges/release.svg)](https://github.com/GaBoron/steam-achievement-localizer-skill/releases/tag/v1.2.0) [![Installation](docs/badges/en/install.svg)](#install) [![Commands](docs/badges/en/commands.svg)](#commands) [![Translation library](docs/badges/en/library.svg)](https://github.com/GaBoron/steam-achievement-translation-library) [![Contributing](docs/badges/en/contributing.svg)](CONTRIBUTING_EN.md) [![MIT](docs/badges/mit.svg)](LICENSE)
 
 ## Related Repository Responsibilities
 

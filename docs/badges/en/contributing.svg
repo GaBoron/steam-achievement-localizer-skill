@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="93" height="20" viewBox="0 0 93 20" role="img" aria-label="Contributing">
   <title>Contributing</title>
-  <rect width="93" height="20" rx="5" fill="#425DC7"/>
+  <rect width="93" height="20" rx="5" fill="#9A4F08"/>
   <path transform="translate(6 4) scale(0.75)" d="M3 6v4M3 2a2 2 0 1 0 .01 0ZM3 10a2 2 0 1 0 .01 0ZM13 10a2 2 0 1 0 .01 0ZM13 10V6q0-2-2-2H8m2-2L8 4l2 2" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="21" y="14" textLength="66" lengthAdjust="spacingAndGlyphs" fill="white" font-family="Arial, Liberation Sans, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="600">Contributing</text>
 </svg>
